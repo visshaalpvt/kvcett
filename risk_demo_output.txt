@@ -1,0 +1,96 @@
+
+========================================================================
+  BURNOUT & FOCUS GUARDIAN -- Risk Prediction Engine Demo
+========================================================================
+
+[Step 1] Ensuring check-in data exists ...
+✅  Database initialized successfully.
+  [OK] Found 7 existing records for user_demo_001.
+
+[Step 2] Running full risk analysis pipeline ...
+
+========================================================================
+  BURNOUT & FOCUS GUARDIAN -- RISK PREDICTION & ANALYSIS REPORT
+========================================================================
+  User: user_demo_001  |  Date: 2026-02-13  |  Data: 7 day(s)
+
+  --- BURNOUT RISK SCORE ---
+  [XX]  72.2/100  (High)
+  [############################............]
+
+  --- FACTOR BREAKDOWN ---
+  Factor                                    Value   Weight   Impact
+  ---------------------------------------- ------  -------  -------
+  (+) Sleep Debt (insufficient / poor sleep)   90%    +20%   18.0%
+  (+) Overwork (excessive work hours)         60%    +18%   10.8%
+  (+) Recovery Deficit (no exercise, late screens)   97%    +17%   16.4%
+  (+) High Stress Level                      100%    +15%   15.0%
+  (+) Meeting Overload (too many meetings)    25%    +10%    2.5%
+  (+) Focus Fragmentation (low deep work)     56%     +8%    4.5%
+  (+) Caffeine Dependency (masking fatigue)  100%     +5%    5.0%
+  (-) Low Mood                                 0%     -7%    0.0%
+
+  --- TOP ROOT CAUSES ---
+  #1  Sleep Debt (insufficient / poor sleep)
+      Value: 90%  |  Impact: 24.9% of total risk
+      >> Your sleep deficit is critical. Prioritise 8+ hours tonight. Consider a power nap. Avoid caffeine after 2 PM.
+
+  #2  Recovery Deficit (no exercise, late screens)
+      Value: 97%  |  Impact: 22.7% of total risk
+      >> Your recovery capacity is critically low. Exercise, proper sleep, and screen-free evenings are non-negotiable.
+
+  #3  High Stress Level
+      Value: 100%  |  Impact: 20.8% of total risk
+      >> Your stress is at dangerous levels. Take a break now. Consider talking to someone. Box breathing: 4-4-4-4.
+
+  --- ACCELERATION DETECTION ---
+  Acceleration: No
+  Risk rising streak:  1 day(s)
+  Sleep falling streak: 6 day(s)
+  Work rising streak:  6 day(s)
+  Acceleration rate:   +6.6 points/day
+  Days to critical:    ALREADY CRITICAL
+  Detail: No acceleration pattern detected.
+
+  --- 7-DAY COLLAPSE FORECAST ---
+  Model: Y = 0.1144*X + 0.1048  (R^2 = 0.950)
+  Trend: rising
+  Collapse probability: 100%
+  Forecast window:
+    Day +1:  90.6%  [##################..]
+    Day +2: 100.0%  [####################] <<< PEAK
+    Day +3: 100.0%  [####################]
+    Day +4: 100.0%  [####################]
+    Day +5: 100.0%  [####################]
+    Day +6: 100.0%  [####################]
+    Day +7: 100.0%  [####################]
+  Linear regression on 7 data points: Y = 0.1145*X + 0.1048 (R^2 = 0.950). Current risk: 77.4%. Forecast peak: 100.0% on day +2. Trend: rising. Severity: CRITICAL. Immediate intervention required to prevent burnout collapse.
+
+========================================================================
+
+========================================================================
+  INDIVIDUAL COMPONENT OUTPUTS (for API integration)
+========================================================================
+
+  risk_score:           72.2
+  risk_class:           High
+  acceleration:         False
+  acceleration_rate:    6.63
+  collapse_probability: 1.0
+  trend_direction:      rising
+
+  Top root cause:       Sleep Debt (insufficient / poor sleep)
+  Recommendation:       Your sleep deficit is critical. Prioritise 8+ hours tonight. Consider a power nap. Avoid caffeine after 2 PM.
+
+  Forecast (next 7 days):
+    Day +1: 90.6%
+    Day +2: 100.0%
+    Day +3: 100.0%
+    Day +4: 100.0%
+    Day +5: 100.0%
+    Day +6: 100.0%
+    Day +7: 100.0%
+
+========================================================================
+  [DONE] Risk Prediction Engine demo complete.
+========================================================================

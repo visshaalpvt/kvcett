@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burnout Guardian Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🔥 Burnout & Focus Guardian</h1>
+        <div>system_status: <span id="status-indicator">checking...</span></div>
+    </header>
+
+    <div class="container">
+        
+        <!-- Summary Stats -->
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>High Risk</h3>
+                <div class="stat-value high-risk" id="stat-high">0</div>
+                <small>Immediate Intervention</small>
+            </div>
+            <div class="card">
+                <h3>Moderate Risk</h3>
+                <div class="stat-value moderate-risk" id="stat-mod">0</div>
+                <small>Monitoring Needed</small>
+            </div>
+            <div class="card">
+                <h3>Stable</h3>
+                <div class="stat-value low-risk" id="stat-low">0</div>
+                <small>Healthy State</small>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="card" style="margin-bottom: 40px; text-align: right;">
+            <button onclick="triggerScan()" id="scan-btn">Run Organizational Scan</button>
+            <button onclick="fetchEmployees()" style="background: transparent; color: white; border: 1px solid #334155;">Refresh Data</button>
+        </div>
+
+        <!-- Employee Table -->
+        <div class="card">
+            <h3>Employee Risk Roster</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Employee ID</th>
+                        <th>Last Scan</th>
+                        <th>Risk Score</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="employee-list">
+                    <!-- Populated by JS -->
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>

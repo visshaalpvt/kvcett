@@ -1,0 +1,15 @@
+==================================================
+  LEADERSHIP RISK REPORT
+  Date: 2026-02-13
+  Total Scanned: 200
+==================================================
+
+  RISK DISTRIBUTION:
+  🔴 High Risk:      0 employees (0.0%)
+  🟡 Moderate Risk:  46 employees (23.0%)
+  🟢 Low Risk:       154 employees (77.0%)
+
+  ⚠️ CRITICAL SPIRALS DETECTED: 0
+     (Employees showing accelerating burnout patterns)
+
+  Top 5 High-Risk Employees:

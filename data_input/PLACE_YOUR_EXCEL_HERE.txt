@@ -1,0 +1,8 @@
+PLEASE READ:
+
+1. Place your Excel file (.csv) in this folder.
+2. Name it 'employees.csv'.
+3. The file should have columns like:
+   user_id, date, sleep_hours, work_hours, stress_level
+
+Once you add your file here, run the ingest script to load it into the engine.

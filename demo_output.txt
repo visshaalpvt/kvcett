@@ -1,0 +1,132 @@
+
+======================================================================
+  BURNOUT & FOCUS GUARDIAN - Data & Intelligence Engine
+======================================================================
+
+[Step 1] Initialising database ...
+✅  Database initialized successfully.
+
+[Step 2] Processing 7-day simulated check-ins ...
+
+  Day 1 (Sat Feb 07)
+    Sleep: 7.5h (Q:4)  |  Work: 8.0h  |  Meetings: 2.0h  |  Deep Work: 4.0h
+    Mood: 4  |  Stress: 2  |  Caffeine: 2 cups  |  Exercise: Yes  |  Late Screen: No
+    +-- Derived Metrics -----------------------------------------+
+    |  Sleep Debt:      10.0%   Overwork:        0.0%    |
+    |  Meeting Load:    25.0%   Focus Frag:     12.5%    |
+    |  Caffeine:         0.0%   Recovery Def:    3.3%    |
+    |---------------------------------------------------|
+    |  >>> BURNOUT RISK:  11.9%                          |
+    +---------------------------------------------------+
+
+  Day 2 (Sun Feb 08)
+    Sleep: 7.0h (Q:4)  |  Work: 8.5h  |  Meetings: 3.0h  |  Deep Work: 3.5h
+    Mood: 4  |  Stress: 2  |  Caffeine: 2 cups  |  Exercise: Yes  |  Late Screen: No
+    +-- Derived Metrics -----------------------------------------+
+    |  Sleep Debt:      10.0%   Overwork:        0.0%    |
+    |  Meeting Load:    35.3%   Focus Frag:     25.0%    |
+    |  Caffeine:         0.0%   Recovery Def:    3.3%    |
+    |---------------------------------------------------|
+    |  >>> BURNOUT RISK:  14.8%                          |
+    +---------------------------------------------------+
+
+  Day 3 (Mon Feb 09)
+    Sleep: 6.5h (Q:3)  |  Work: 9.0h  |  Meetings: 4.0h  |  Deep Work: 2.5h
+    Mood: 3  |  Stress: 3  |  Caffeine: 3 cups  |  Exercise: Yes  |  Late Screen: Yes
+    +-- Derived Metrics -----------------------------------------+
+    |  Sleep Debt:      30.0%   Overwork:        0.0%    |
+    |  Meeting Load:    44.4%   Focus Frag:     43.8%    |
+    |  Caffeine:         0.0%   Recovery Def:   43.3%    |
+    |---------------------------------------------------|
+    |  >>> BURNOUT RISK:  33.5%                          |
+    +---------------------------------------------------+
+
+  Day 4 (Tue Feb 10)
+    Sleep: 6.0h (Q:3)  |  Work: 10.0h  |  Meetings: 5.0h  |  Deep Work: 2.0h
+    Mood: 3  |  Stress: 4  |  Caffeine: 4 cups  |  Exercise: No  |  Late Screen: Yes
+    +-- Derived Metrics -----------------------------------------+
+    |  Sleep Debt:      40.0%   Overwork:       20.0%    |
+    |  Meeting Load:    50.0%   Focus Frag:     56.2%    |
+    |  Caffeine:        33.3%   Recovery Def:   80.0%    |
+    |---------------------------------------------------|
+    |  >>> BURNOUT RISK:  50.6%                          |
+    +---------------------------------------------------+
+
+  Day 5 (Wed Feb 11)
+    Sleep: 5.5h (Q:2)  |  Work: 11.0h  |  Meetings: 5.5h  |  Deep Work: 1.5h
+    Mood: 2  |  Stress: 4  |  Caffeine: 5 cups  |  Exercise: No  |  Late Screen: Yes
+    +-- Derived Metrics -----------------------------------------+
+    |  Sleep Debt:      60.0%   Overwork:       40.0%    |
+    |  Meeting Load:    50.0%   Focus Frag:     65.6%    |
+    |  Caffeine:        66.7%   Recovery Def:   86.7%    |
+    |---------------------------------------------------|
+    |  >>> BURNOUT RISK:  64.2%                          |
+    +---------------------------------------------------+
+
+  Day 6 (Thu Feb 12)
+    Sleep: 5.0h (Q:2)  |  Work: 10.5h  |  Meetings: 2.0h  |  Deep Work: 3.0h
+    Mood: 2  |  Stress: 5  |  Caffeine: 5 cups  |  Exercise: No  |  Late Screen: Yes
+    +-- Derived Metrics -----------------------------------------+
+    |  Sleep Debt:      70.0%   Overwork:       30.0%    |
+    |  Meeting Load:    19.1%   Focus Frag:     25.0%    |
+    |  Caffeine:        66.7%   Recovery Def:   90.0%    |
+    |---------------------------------------------------|
+    |  >>> BURNOUT RISK:  58.5%                          |
+    +---------------------------------------------------+
+
+  Day 7 (Fri Feb 13)
+    Sleep: 4.5h (Q:1)  |  Work: 12.0h  |  Meetings: 3.0h  |  Deep Work: 1.0h
+    Mood: 1  |  Stress: 5  |  Caffeine: 6 cups  |  Exercise: No  |  Late Screen: Yes
+    +-- Derived Metrics -----------------------------------------+
+    |  Sleep Debt:      90.0%   Overwork:       60.0%    |
+    |  Meeting Load:    25.0%   Focus Frag:     56.2%    |
+    |  Caffeine:        100.0%   Recovery Def:   96.7%    |
+    |---------------------------------------------------|
+    |  >>> BURNOUT RISK:  77.4%                          |
+    +---------------------------------------------------+
+
+  [OK] All 7 days processed and stored.
+
+[Step 3] Running 7-day trend analysis ...
+
+======================================================================
+  7-DAY TREND REPORT
+======================================================================
+  Data points: 7 day(s)
+
+  Sleep Debt                       90%  [##################..]  ↗ worsening
+                                 avg: 44%   vals: [0.1, 0.1, 0.3, 0.4, 0.6, 0.7, 0.9]
+
+  Overwork                         60%  [############........]  ↗ worsening
+                                 avg: 21%   vals: [0.0, 0.0, 0.0, 0.2, 0.4, 0.3, 0.6]
+
+  Meeting Overload                 25%  [#####...............]  → stable
+                                 avg: 36%   vals: [0.25, 0.35, 0.44, 0.5, 0.5, 0.19, 0.25]
+
+  Focus Fragmentation              56%  [###########.........]  ↗ worsening
+                                 avg: 41%   vals: [0.12, 0.25, 0.44, 0.56, 0.66, 0.25, 0.56]
+
+  Caffeine Overuse                100%  [####################]  ↗ worsening
+                                 avg: 38%   vals: [0.0, 0.0, 0.0, 0.33, 0.67, 0.67, 1.0]
+
+  Recovery Deficit                 97%  [###################.]  ↗ worsening
+                                 avg: 58%   vals: [0.03, 0.03, 0.43, 0.8, 0.87, 0.9, 0.97]
+
+  Burnout Risk                     77%  [###############.....]  ↗ worsening
+                                 avg: 44%   vals: [0.12, 0.15, 0.34, 0.51, 0.64, 0.58, 0.77]
+
+  --- Alerts ---------------------------------------------------
+    ??  Sleep Debt has been rising for 5 consecutive days.
+    ?  Sleep Debt is critically high (90%).
+    ?  Overwork is elevated (60%).
+    ?  Focus Fragmentation is elevated (56%).
+    ?  Caffeine Overuse is critically high (100%).
+    ??  Recovery Deficit has been rising for 5 consecutive days.
+    ?  Recovery Deficit is critically high (97%).
+    ?  Burnout Risk is critically high (77%).
+
+  ?? MODERATE BURNOUT RISK ? 7-day average is 44% and ? worsening. Monitor closely.
+======================================================================
+
+  [DB] Verified: 7 records stored in database.
+

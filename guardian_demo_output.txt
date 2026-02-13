@@ -1,0 +1,35 @@
+
+========================================================================
+  🔥 BURNOUT & FOCUS GUARDIAN — AUTONOMOUS RECOVERY DEMO
+========================================================================
+✅  Database initialized successfully.
+  [..] Resetting demo data for clean state ...
+  [OK] Inserted 7 records for user_guardian_001.
+
+  [1] ANALYZING CURRENT STATE (Day 7)...
+      Risk Score: 8.0 (Low)
+      Top Root Cause: High Stress Level
+
+  [2] AI MODEL PREDICTION (Logistic Regression)...
+  [AI] Training Logistic Regression model on synthetic data...
+  [AI] Training complete.
+      Burnout Probability (AI): 99.01% (CRITICAL)
+
+  [3] GENERATING INTERVENTION PLAN...
+      Intensity: LOW
+      Suggested Actions:
+      - Write down 3 things you finished today.
+      - Call a friend or family member for a 5-min chat.
+      - Listen to your favorite upbeat playlist.
+
+  [4] SIMULATING NEXT DAY (MONITORING LOOP)...
+      > Simulation: User follows 'Guardian Mode' protocol.
+      > Day +1: Sleep 9h, Work 6h, Stress drops to 3.
+
+      Day +1 Risk Score: 8.0 (Low)
+      ❌ NO IMPROVEMENT (+0.0 points).
+      Action: ESCALATE to human manager intervention.
+
+========================================================================
+  [DONE] Autonomous Loop Complete.
+========================================================================
